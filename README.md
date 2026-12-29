@@ -103,6 +103,10 @@ An interactive three-page Power BI dashboard was developed.
 
 ### Page 1: Steam Market Overview
 
+
+<img width="770" height="1200" alt="Steam_Market_Overview" src="https://github.com/user-attachments/assets/bf83b9fe-fd2e-4efe-8108-c320f5068ed1" />
+
+
 Visualizations include:
 
 - Total Steam games
@@ -113,6 +117,9 @@ Visualizations include:
 
 ### Page 2: Game Performance
 
+<img width="1750" height="932" alt="Game_Performance" src="https://github.com/user-attachments/assets/c44788d1-09d7-4b1d-8de1-56e6a4a93b0d" />
+
+
 Visualizations include:
 
 - Top 10 most-reviewed Steam games
@@ -121,6 +128,9 @@ Visualizations include:
 - Games with recorded player activity
 
 ### Page 3: Pricing & Business Insights
+
+<img width="1776" height="974" alt="Pricing_Business_Insights" src="https://github.com/user-attachments/assets/bd50e3a0-4efe-4aee-9d28-9469dceeaffb" />
+
 
 Visualizations include:
 
